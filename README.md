@@ -3,7 +3,7 @@
 Five ways to resolve roles and permissions in Laravel, run on the same data and the same request: a query per check, [spatie/laravel-permission](https://github.com/spatie/laravel-permission) as installed, Spatie with eager loading, Spatie with a per-user `Cache::remember()`, and [scabarcas/laravel-permissions-redis](https://github.com/scabarcas17/laravel-permissions-redis). Each run reports SQL queries, Redis commands and wall-clock time, with MySQL and Redis on the same Docker network or behind a fixed added latency.
 
 Tested against:
-- `scabarcas/laravel-permissions-redis` **4.3.0**, through the `feat/v4.3.0` branch of the VCS repository in `composer.json` until it is tagged; **4.2.0** for the before-and-after row
+- `scabarcas/laravel-permissions-redis` **4.3.0** from Packagist; **4.2.0** for the before-and-after row
 - `spatie/laravel-permission` **7.2.4**
 - Laravel 13.2 on PHP 8.4 (the Docker image)
 
@@ -134,7 +134,7 @@ From the two-strategy version of the dashboard.
 
 - Laravel 13, PHP 8.4 (Docker image)
 - spatie/laravel-permission 7.2.4
-- scabarcas/laravel-permissions-redis 4.3.0 (`feat/v4.3.0` until it is tagged)
+- scabarcas/laravel-permissions-redis 4.3.0
 - MySQL 8.4 or SQLite, Redis 7, toxiproxy 2.9
 - barryvdh/laravel-debugbar for the dashboard
 

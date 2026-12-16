@@ -5,18 +5,12 @@
     "description": "The skeleton application for the Laravel framework.",
     "keywords": ["laravel", "framework"],
     "license": "MIT",
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/scabarcas17/laravel-permissions-redis.git"
-        }
-    ],
     "require": {
         "php": "^8.3",
         "laravel/framework": "^13.0",
         "laravel/tinker": "^3.0",
         "predis/predis": "^3.4",
-        "scabarcas/laravel-permissions-redis": "dev-feat/v4.3.0"
+        "scabarcas/laravel-permissions-redis": "^4.3"
     },
     "require-dev": {
         "barryvdh/laravel-debugbar": "^4.1",

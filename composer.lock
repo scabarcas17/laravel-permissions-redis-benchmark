@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "327910c2cec2a824e1d751d493f80cc4",
+    "content-hash": "463832e53eb7af7d3611f8c08ad5c5ef",
     "packages": [
         {
             "name": "brick/math",
@@ -3362,16 +3362,16 @@
         },
         {
             "name": "scabarcas/laravel-permissions-redis",
-            "version": "dev-feat/v4.3.0",
+            "version": "v4.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/scabarcas17/laravel-permissions-redis.git",
-                "reference": "7709660612d5edeffc0a476d0e3ef60bb3f164f4"
+                "reference": "24f5a10e4b411dc9f85aaf4c7ca39ca3726a5642"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/scabarcas17/laravel-permissions-redis/zipball/7709660612d5edeffc0a476d0e3ef60bb3f164f4",
-                "reference": "7709660612d5edeffc0a476d0e3ef60bb3f164f4",
+                "url": "https://api.github.com/repos/scabarcas17/laravel-permissions-redis/zipball/24f5a10e4b411dc9f85aaf4c7ca39ca3726a5642",
+                "reference": "24f5a10e4b411dc9f85aaf4c7ca39ca3726a5642",
                 "shasum": ""
             },
             "require": {
@@ -3385,7 +3385,7 @@
             "require-dev": {
                 "larastan/larastan": "^3",
                 "laravel/framework": "^12.0|^13.0",
-                "laravel/pint": "1.32.1",
+                "laravel/pint": "1.32.3",
                 "orchestra/testbench": "^10.11|^11.0",
                 "pestphp/pest": "^4.4",
                 "phpstan/phpstan": "^2.1",
@@ -3410,28 +3410,7 @@
                     "Scabarcas\\LaravelPermissionsRedis\\": "src/"
                 }
             },
-            "autoload-dev": {
-                "psr-4": {
-                    "Scabarcas\\LaravelPermissionsRedis\\Tests\\": "tests/"
-                }
-            },
-            "scripts": {
-                "test": [
-                    "pest"
-                ],
-                "test:coverage": [
-                    "pest --coverage --min=80"
-                ],
-                "format": [
-                    "pint"
-                ],
-                "analyse": [
-                    "phpstan analyse"
-                ],
-                "mutate": [
-                    "infection --threads=4 --show-mutations"
-                ]
-            },
+            "notification-url": "https://packagist.org/downloads/",
             "license": [
                 "MIT"
             ],
@@ -3458,17 +3437,17 @@
                 "roles"
             ],
             "support": {
+                "docs": "https://github.com/scabarcas17/laravel-permissions-redis#readme",
                 "issues": "https://github.com/scabarcas17/laravel-permissions-redis/issues",
-                "source": "https://github.com/scabarcas17/laravel-permissions-redis",
-                "docs": "https://github.com/scabarcas17/laravel-permissions-redis#readme"
+                "source": "https://github.com/scabarcas17/laravel-permissions-redis"
             },
             "funding": [
                 {
-                    "type": "github",
-                    "url": "https://github.com/sponsors/scabarcas17"
+                    "url": "https://github.com/sponsors/scabarcas17",
+                    "type": "github"
                 }
             ],
-            "time": "2026-10-29T21:41:41+00:00"
+            "time": "2026-12-16T15:44:14+00:00"
         },
         {
             "name": "symfony/clock",
@@ -8618,9 +8597,7 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": {
-        "scabarcas/laravel-permissions-redis": 20
-    },
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
